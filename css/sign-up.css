@@ -53,9 +53,18 @@ button:hover {
   color: var(--primary-color);
 }
 
+/* ---------------- Media Queries ---------------- */
+@media (max-width: 900px) { 
+  .form-section {
+    margin: 2rem auto;
+    padding: 1.8rem;
+    max-width: 90%;
+  }
+}
+
 @media (max-width: 600px) {
   .form-section {
-    margin: 2rem;
+    margin: 2rem 1rem;
     padding: 1.5rem;
   }
 }
